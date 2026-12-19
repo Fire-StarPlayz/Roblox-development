@@ -1,0 +1,2 @@
+-- Placeholder: overrides Roblox's default Animate script. Avalanche Rush penguins are animated by
+-- ReplicatedStorage.AvalancheRush.Client.PenguinAnimationController (procedural Motor6D poses).
